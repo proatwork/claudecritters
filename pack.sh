@@ -9,7 +9,7 @@ zip="$build_dir/ClaudeCritters-share.zip"
 mac_zip="$build_dir/ClaudeCritters-mac.zip"
 apk="$build_dir/ClaudeCritters-android.apk"
 # Only what is listed here is packed, so the PIN and keys in data/ and the real conversations in screenshots/ stay out.
-sources=(server collector mac android .gitignore pack.sh MANUAL.md README.md LICENSE)
+sources=(server collector mac android art .gitignore pack.sh MANUAL.md README.md LICENSE)
 
 "$project_dir/mac/build.sh"
 (cd "$project_dir/android" && ./gradlew assembleRelease)
