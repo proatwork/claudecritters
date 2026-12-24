@@ -2,6 +2,8 @@
 
 [![A row of small round creatures, one for each Claude Code session. One is waving and asks: Can I run the tests?](art/banner.svg)](https://www.youtube.com/watch?v=YiHOrqmGc98)
 
+[▶ Watch the demo](https://www.youtube.com/watch?v=YiHOrqmGc98)
+
 Turns an Android phone into a small dashboard for Claude Code on your Mac. It shows your conversations and plan limits, and lets you answer Claude's permission prompts from the phone.
 
 **Unofficial.** This project is not made or endorsed by Anthropic. It relies on parts of Claude Code and the Claude app that are not documented, so an update of those can break it.
