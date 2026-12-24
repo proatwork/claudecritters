@@ -1,0 +1,5 @@
+<resources>
+    <color name="background">#0C5957</color>
+    <color name="critter">#D9F25A</color>
+    <color name="critter_face">#0A3233</color>
+</resources>

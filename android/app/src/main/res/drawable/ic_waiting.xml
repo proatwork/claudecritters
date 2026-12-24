@@ -1,0 +1,11 @@
+<!-- The critter of ic_launcher as a silhouette, because Android shows only the shape of a notification icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="104"
+    android:viewportHeight="104">
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M52,18C78,18 86,42 84,66C83,86 73,92 52,92C31,92 21,86 20,66C18,42 26,18 52,18ZM32,46a8,8 0,1 0,16 0a8,8 0,1 0,-16 0M56,46a8,8 0,1 0,16 0a8,8 0,1 0,-16 0M45,66a7,6 0,1 0,14 0a7,6 0,1 0,-14 0" />
+</vector>
